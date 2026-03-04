@@ -1,0 +1,58 @@
+/* ByteMarket Styles */
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    background:#f7f7f7;
+    color:#333;
+}
+
+header {
+    background:#295073;
+    color:#fff;
+    text-align:center;
+    padding:1rem;
+}
+
+header h1 { margin:0; font-size:2rem; }
+
+/* Tabs */
+.tabs { text-align:center; margin:1rem 0; }
+.tab-button {
+    background:#e0e0e0; border:none; padding:.5rem 1rem; margin:0 .2rem;
+    cursor:pointer; font-weight:bold; border-radius:5px; transition:.3s;
+}
+.tab-button:hover { background:#c8743d; color:#fff; }
+.tab-button.active { background:#295073; color:#fff; }
+
+/* Tab content */
+.tab-content { display:none; padding:1rem; }
+.tab-content.active { display:block; }
+
+/* Grid 3x2 */
+.tab-content .grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    grid-template-rows:repeat(2,auto);
+    gap:1rem;
+}
+
+.product-card {
+    background:#fff;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    cursor:pointer;
+    transition: transform .2s, box-shadow .2s;
+}
+.product-card:hover { transform:translateY(-5px); box-shadow:0 4px 12px rgba(0,0,0,0.15); }
+
+.product-card img { width:100%; display:block; }
+.product-card h3 { margin:.5rem; color:#295073; font-size:1.1rem; }
+
+@media (max-width:900px){
+    .tab-content .grid { grid-template-columns:repeat(2,1fr); grid-template-rows:auto; }
+}
+@media (max-width:600px){
+    .tab-content .grid { grid-template-columns:1fr; grid-template-rows:auto; }
+}
